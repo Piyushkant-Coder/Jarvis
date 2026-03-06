@@ -1,0 +1,7 @@
+requests
+openai-whisper
+sounddevice
+numpy
+pyttsx3
+pvporcupine
+pyaudio
